@@ -19,7 +19,20 @@ Workshop tasks are in [Workshop-1.txt](Week%201/Workshop-1.txt).
 
 ## Week 2
 
-Tasks have not been added yet.
+Workshop exercises are in [Week 2](Week%202/).
+
+1. Single inheritance.
+2. Multilevel inheritance.
+3. Hierarchical inheritance.
+4. Hybrid inheritance.
+5. Access the parent class constructor.
+6. Access the parent class method.
+7. Abstract class with an abstract method.
+8. Abstract class with concrete methods.
+9. Basic interface implementation.
+10. Multiple interface implementation.
+11. Multiple inheritance using interfaces.
+12. Handling default method conflicts.
 
 ## Week 3
 
