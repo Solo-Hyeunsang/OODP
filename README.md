@@ -36,4 +36,11 @@ Workshop exercises are in [Week 2](Week%202/).
 
 ## Week 3
 
-Tasks have not been added yet.
+Workshop exercises are in [Week 3](Week%203/).
+
+1. Create competitor classes that store an ID, name, level, and country, and calculate an overall score.
+2. Encapsulate a competitor's first and last name in a `Name` class.
+3. Use inheritance to create beginner, intermediate, and advanced competitors with different IDs and scores.
+4. Override score and details methods for archery, esports, and shooting competitors, then demonstrate polymorphism with a shared competitor list.
+5. Check competitor types with `instanceof` before downcasting to access subclass-specific actions and details; demonstrate handling an invalid cast.
+6. Extend competition rules while inheriting a final rules-display method.
